@@ -11,8 +11,9 @@ export const site = {
   address: "Brisas del Golf, Signature Plaza, piso 2, consultorio 5, Panamá",
   // PENDIENTE: confirmar horario de atención.
   hours: "Horario por confirmar · consulta disponibilidad por WhatsApp",
-  // PENDIENTE: reemplazar por el pin exacto de Google Maps.
-  mapsQuery: "Signature Plaza, Brisas del Golf, Panamá",
+  // Ficha de Vascular Lab en Google Maps: enlace para compartir e identificador (CID) para el mapa incrustado.
+  mapsUrl: "https://maps.app.goo.gl/uVXKZvqnUWzSxyDy7",
+  mapsCid: "6808766381980139330",
 };
 
 export const nav = [
@@ -34,5 +35,5 @@ export function studyWaLink(studyName: string) {
 }
 
 export const telLink = `tel:+${site.whatsapp}`;
-export const mapsDirectionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`;
-export const mapsEmbedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&z=16&output=embed`;
+export const mapsDirectionsUrl = site.mapsUrl;
+export const mapsEmbedUrl = `https://maps.google.com/maps?cid=${site.mapsCid}&z=16&output=embed`;
